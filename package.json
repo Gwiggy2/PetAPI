@@ -1,0 +1,15 @@
+{
+  "name": "petapi",
+  "version": "1.0.0",
+  "description": "API for my Final Year Project",
+  "license": "ISC",
+  "author": "Gwigg",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

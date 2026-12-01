@@ -1,0 +1,52 @@
+{
+    "dachshund": {
+        "name": "Dachsund",
+        "facts": [
+            "Dauchshunds were bred in Germany to hunt badgers",
+            "Dauchunds live 14-16 years with it not being rare to hit 20."
+        ],
+        "welfareTips": [
+            "Make sure your dachshund is on salmon oil from 6 months old. Helps joints and coat.", 
+            "Provide ramps and mini staircases to get on sofas or beds since jumping hurts their back.",
+            "Avoid leaving them home alone for extended periods of time."
+        ]
+    },
+    "guinea pig": {
+        "name": "Guinea Pig",
+        "facts": [
+            "Their vision is approximately 340 degrees to detect predators.",
+            "When guinea pigs are happy, they hop."
+        ],
+        "welfareTips": [
+            "80% of their diet is hay", 
+            "They can not store vitamin c, therefore they need green leafy vegetables.",
+            "Their teeth grow rapidly, therefore you need to give them stuff to chew."
+        ]
+    },
+    "rabbit": {
+        "name": "Rabbit",
+        "facts": [
+            "Rabbits can rotate their ears to help locate sound.",
+            "A rabbit's teeth grow continuosly throughout it's life",
+            "Rabbits are social animals and should be housed together, however it might take some time to get used to them."
+        ],
+        "welfareTips": [
+            "Provide unlimited hay, which should make up most of their diet.",
+            "Give them plenty of space to run, jump, and stretch.",
+            "Never pick rabbits up by their ears, this can hurt them severely."
+        ]
+    },
+    "cat": {
+        "name": "Cat",
+        "facts": [
+            "Cats spend approxiately 12-16 hours a day asleep.",
+            "Cats use scent glands to mark familiar objects.",
+            "A cat's whiskers help them navigate their surroundings."
+        ],
+        "welfareTips": [
+            "Provide scratching posts to allow cats to maintain their claws and exhibit natural scratching behavior",
+            "Make sure cats have access to fresh drinking water every day.",
+            "Keep litter trays clean and provide enough trays for the number of cats in your household."
+        ]
+    }
+}
